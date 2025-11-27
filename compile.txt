@@ -1,0 +1,11 @@
+# 1. Packages und Entities
+ghdl -a IEEE_1164_Gates_pkg.vhdl
+ghdl -a gates.vhdl
+ghdl -a IEEE_1164_Gates.vhdl
+
+# 2. Architectures
+ghdl -a IEEE_1164_Gates_beh.vhdl
+ghdl -a gates_beh.vhdl 
+
+# 3. Testbench
+ghdl -a testbench.vhdl

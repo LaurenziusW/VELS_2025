@@ -1,0 +1,45 @@
+v 4
+file . "gates_beh.vhdl" "9882dad33b5371fb1e56065859850fd2a8226c69" "20251029171535.254":
+  architecture behavior of gates at 1( 0) + 0 on 201;
+file . "IEEE_1164_Gates.vhdl" "e6d9579d480f52ca8e97a7d3655960a181635351" "20251029171535.188":
+  entity and2 at 1( 0) + 0 on 165;
+  entity and3 at 17( 306) + 0 on 166;
+  entity and4 at 30( 552) + 0 on 167;
+  entity nand2 at 48( 922) + 0 on 168;
+  entity nand3 at 60( 1138) + 0 on 169;
+  entity nand4 at 73( 1386) + 0 on 170;
+  entity or2 at 90( 1757) + 0 on 171;
+  entity or3 at 102( 1969) + 0 on 172;
+  entity or4 at 115( 2213) + 0 on 173;
+  entity nor2 at 132( 2577) + 0 on 174;
+  entity nor3 at 143( 2793) + 0 on 175;
+  entity nor4 at 156( 3039) + 0 on 176;
+  entity xor2 at 173( 3406) + 0 on 177;
+  entity xor3 at 185( 3622) + 0 on 178;
+  entity xor4 at 198( 3868) + 0 on 179;
+  entity xnor2 at 215( 4237) + 0 on 180;
+  entity xnor3 at 227( 4453) + 0 on 181;
+  entity xnor4 at 240( 4701) + 0 on 182;
+file . "IEEE_1164_Gates_pkg.vhdl" "9ea54b1626884f946874e2f9de56f2e4d0d26332" "20251029171535.101":
+  package ieee_1164_gates_pkg at 1( 0) + 0 on 163;
+file . "gates.vhdl" "22d0cb0c7e171d446df38bd7ac6369b7fbecc5a5" "20251029171535.173":
+  entity gates at 1( 0) + 0 on 164;
+file . "IEEE_1164_Gates_beh.vhdl" "cc3f3e5d71686d905ea6e218600cf4481b546504" "20251029171535.212":
+  architecture behavior of and2 at 1( 0) + 0 on 183;
+  architecture behavior of and3 at 12( 222) + 0 on 184;
+  architecture behavior of and4 at 17( 316) + 0 on 185;
+  architecture behavior of nand2 at 25( 506) + 0 on 186;
+  architecture behavior of nand3 at 30( 599) + 0 on 187;
+  architecture behavior of nand4 at 35( 699) + 0 on 188;
+  architecture behavior of or2 at 43( 894) + 0 on 189;
+  architecture behavior of or3 at 48( 979) + 0 on 190;
+  architecture behavior of or4 at 53( 1070) + 0 on 191;
+  architecture behavior of nor2 at 61( 1256) + 0 on 192;
+  architecture behavior of nor3 at 66( 1347) + 0 on 193;
+  architecture behavior of nor4 at 71( 1444) + 0 on 194;
+  architecture behavior of xor2 at 79( 1635) + 0 on 195;
+  architecture behavior of xor3 at 84( 1722) + 0 on 196;
+  architecture behavior of xor4 at 89( 1816) + 0 on 197;
+  architecture behavior of xnor2 at 98( 2006) + 0 on 198;
+  architecture behavior of xnor3 at 103( 2099) + 0 on 199;
+  architecture behavior of xnor4 at 108( 2199) + 0 on 200;
